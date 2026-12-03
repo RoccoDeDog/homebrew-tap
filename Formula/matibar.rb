@@ -1,8 +1,8 @@
 class Matibar < Formula
   desc "Fully custom Touch Bar for MacBook Pro"
   homepage "https://github.com/RoccoDeDog/MatiBar"
-  url "https://github.com/RoccoDeDog/MatiBar/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "daaace37cc4e45fbdce4d54d7cc9d21ec4a6facd2eebd5f679e29da449b4bacf"
+  url "https://github.com/RoccoDeDog/MatiBar/archive/refs/tags/v1.0.3.tar.gz"
+  sha256 "4216150a4fc3773361ae8548b7ba9cd8092e3c864e8704ce0db8acba468799fc"
   license "MIT"
 
   livecheck do
